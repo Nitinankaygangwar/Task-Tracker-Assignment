@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Page Background (Mixed Pastel Grid) ===== */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #fef8fc;
+    background-image:
+        linear-gradient(to right, rgba(255, 215, 235, 0.22) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(210, 225, 255, 0.22) 1px, transparent 1px),
+        radial-gradient(circle at top left, rgba(255, 255, 255, 0.6), transparent 60%);
+    background-size: 46px 46px;
+}
+
+/* ===== Main Task Container (BIGGER & Modern Card) ===== */
+.container {
+    width: 450px;              /* increased from 370px */
+    padding: 32px;             /* increased padding */
+
+    background: linear-gradient(145deg, #ffffff, #f2f6ff);
+    border-radius: 22px;
+
+    box-shadow:
+        0 30px 60px rgba(0, 0, 0, 0.15),
+        0 15px 25px rgba(110, 168, 255, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+
+    backdrop-filter: blur(8px);
+}
+
+/* ===== Heading ===== */
+h1 {
+    text-align: center;
+    margin-bottom: 26px;
+    font-size: 26px;            /* bigger heading */
+    font-weight: 600;
+    color: #2f2f2f;
+}
+
+/* ===== Input Section ===== */
+.task-input {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    outline: none;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+.task-input input:focus {
+    border-color: #8aa7ff;
+    box-shadow: 0 0 0 4px rgba(138, 167, 255, 0.2);
+}
+
+/* ===== Add Button ===== */
+.task-input button {
+    padding: 12px 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #7aa7ff, #b18cff);
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.task-input button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(122, 167, 255, 0.45);
+}
+
+/* ===== Task List ===== */
+ul {
+    list-style: none;
+}
+
+/* ===== Each Task Item ===== */
+li {
+    background: linear-gradient(135deg, #ffffff, #f4f7ff);
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    box-shadow:
+        0 8px 16px rgba(0, 0, 0, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+/* ===== Task Text ===== */
+.task-text {
+    flex: 1;
+    font-size: 15px;
+    color: #333;
+}
+
+.task-text.completed {
+    text-decoration: line-through;
+    color: #22c55e;
+}
+
+/* ===== Status Label ===== */
+.status {
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin-right: 10px;
+    background: #eef2ff;
+    color: #4f46e5;
+}
+
+/* ===== Complete Button ===== */
+.complete-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 7px 12px;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #34d399, #22c55e);
+    color: white;
+    font-size: 13px;
+    transition: transform 0.15s, opacity 0.15s;
+}
+
+.complete-btn:hover {
+    transform: scale(1.06);
+    opacity: 0.9;
+}
